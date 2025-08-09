@@ -1,0 +1,114 @@
+.layout {
+  background: #fbfbfc;
+}
+
+header nav {
+  box-shadow: 10px 10px 20px rgba(218, 213, 213, 0.15);
+  width: fit-content;
+  background: white;
+  border-radius: 28px;
+}
+
+.link {
+  padding: 12px 24px;
+  color: #B2B3BD;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.active {
+  color: white;
+  background: #4ACD8D;
+  border-radius: 20px;
+}
+
+.wrap-content {
+  gap: 20px;
+}
+
+.item {
+  border-radius: 15px;
+}
+
+.item img {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.order-info {
+  min-width: 300px;
+  box-shadow: 10px 10px 20px rgba(218, 213, 213, 0.15);
+}
+
+input {
+  width: 100%;
+  border: 1px solid #F1F1F3;
+  height: 52px;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+}
+
+input::placeholder {
+  color: #B2B3BD;
+  opacity: 1;
+}
+
+input:focus {
+  border: 1px solid #6F49FD;
+}
+
+p.error {
+  color: #EB5757;
+  margin-bottom: 12px;
+}
+
+.input-required {
+  border: 1px solid #EB5757;
+}
+
+button {
+  cursor: pointer;
+}
+
+button.submit {
+  height: 52px;
+}
+
+button.submit:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.order-list li {
+  border: 1px solid #F1F1F3;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.text-primary {
+  color: #171725;
+}
+
+.text-purple {
+  color: #6F49FD;
+}
+
+.text-gray {
+  color: #B2B3BD;
+}
+
+.text-green {
+  color: #1DC071;
+}
+
+.border-green {
+  border-color: #1DC071;
+}
+
+.bg-green {
+  background-color: #1DC071;
+}
